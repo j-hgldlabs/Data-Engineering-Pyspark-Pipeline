@@ -1,0 +1,136 @@
+############################
+# Secrets and Credentials
+############################
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+.pgpass
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+############################
+# Virtual Environments
+############################
+.venv/
+venv/
+ENV/
+env/
+
+############################
+# Jupyter / IPython
+############################
+.ipynb_checkpoints/
+.profile_default/
+.ipython/
+
+############################
+# Spark / JVM
+############################
+spark-warehouse/
+derby.log
+metastore_db/
+*.jar
+
+############################
+# Data Artifacts
+############################
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+lakehouse/
+
+############################
+# PostgreSQL
+############################
+pg_dump/
+pg_restore/
+*.dump
+*.backup
+
+############################
+# VS Code / Editors
+############################
+.vscode/
+.idea/
+*.code-workspace
+
+############################
+# Logs and Runtime Files
+############################
+*.log
+logs/
+tmp/
+temp/
+
+############################
+# macOS
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+############################
+# Windows
+############################
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# Spark Runtime Artifacts
+############################
+_SUCCESS
+part-*.snappy.parquet
+spark-warehouse/
+metastore_db/
+
+############################
+# JVM / Spark Crash Logs
+############################
+hs_err_pid*
+replay_pid*
+
+############################
+# Python Bytecode
+############################
+*.pyc
+*.pyo
+
+############################
+# SQL Temp / Backup Files
+############################
+*.sql.bak
+*.sql.tmp
+
+############################
+# Local Tooling
+############################
+.envrc
+.python-version
+
+############################
+# Generated Tree Outputs
+############################
+STRUCTURE.txt
+project_structure.txt
