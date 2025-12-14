@@ -2,7 +2,7 @@ from pyspark.sql import functions as F
 from datetime import date
 from src.utils.spark import get_spark
 
-RAW_PATH = "data/raw/orders_csv/orders_20251213.csv"
+RAW_PATH = "{path_to_file}orders_20251213.csv"
 BRONZE_PATH = "lakehouse/bronze/orders"
 
 spark = get_spark("bronze_orders_ingest")

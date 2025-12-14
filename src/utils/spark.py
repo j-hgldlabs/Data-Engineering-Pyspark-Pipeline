@@ -2,7 +2,7 @@ from pyspark.sql import SparkSession
 import os
 
 def get_spark(app_name="local_lakehouse"):
-    postgres_jar_path = os.getenv("POSTGRES_JAR_PATH", "/Users/joshh./data_pipeline_12132025/jars/postgresql-42.7.3.jar")
+    postgres_jar_path = os.getenv("POSTGRES_JAR_PATH", "{path_to_jar}/jars/postgresql-42.7.3.jar")
 
     spark = (
         SparkSession.builder
